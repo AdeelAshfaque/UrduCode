@@ -20,3 +20,7 @@ htmlcov/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local assistant skill links (point into the virtual environment)
+.agents/
+.claude/
